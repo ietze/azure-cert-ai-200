@@ -12,6 +12,6 @@ COPY main.py .
 RUN useradd --create-home appuser
 USER appuser
 
-EXPOSE 8000
+EXPOSE 80
 
-CMD ["fastapi", "run", "main.py", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["fastapi", "run", "main.py", "--host", "0.0.0.0", "--port", "80"]
